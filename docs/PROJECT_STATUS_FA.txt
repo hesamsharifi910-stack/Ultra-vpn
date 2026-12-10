@@ -1,0 +1,19 @@
+وضعیت اولیه پروژه Ultra-vpn
+
+- مخزن هدف: hesamsharifi910-stack/Ultra-vpn
+- هدف فعلی: ایجاد اسکلت Android و فعال‌سازی بیلد در GitHub Actions
+- بخش‌های برنامه: Tor، Geph، Fox، Store
+- وضعیت موتورهای VPN: هنوز یکپارچه نشده‌اند.
+- وضعیت Store: هنوز پیاده‌سازی نشده؛ فقط در نقشه راه قرار دارد.
+- شناسه برنامه فعلی: com.hesam.ultravpn (موقت)
+- حداقل SDK: 26
+- compile/target SDK: 35
+- JDK: 17
+- AGP: 8.6.1
+- Gradle: 8.7
+
+گام بعدی کاربر:
+فایل ZIP را در Termux استخراج کند، به مخزن GitHub متصل شود، فایل‌ها را commit و push کند و سپس نتیجه workflow را در تب Actions بررسی کند.
+
+توجه:
+این اسکلت به‌تنهایی VPN واقعی نیست. هیچ موتور Tor، Geph یا Fox و هیچ محتوای دانلودی Store در آن قرار ندارد.
